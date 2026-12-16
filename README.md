@@ -17,16 +17,16 @@ Full-stack developer building open-source apps for the internet. <br>Learning so
 # 🔥 Live Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/ijsKoud/tokensmith/pull/2) in [ijsKoud/tokensmith](https://github.com/ijsKoud/tokensmith)
-2. 🎉 Merged PR [#4](https://github.com/ijsKoud/web-monorepo-template/pull/4) in [ijsKoud/web-monorepo-template](https://github.com/ijsKoud/web-monorepo-template)
-3. 💪 Opened PR [#4](https://github.com/ijsKoud/web-monorepo-template/pull/4) in [ijsKoud/web-monorepo-template](https://github.com/ijsKoud/web-monorepo-template)
-4. 🎉 Merged PR [#12](https://github.com/ijsKoud/kotlin-monorepo-template/pull/12) in [ijsKoud/kotlin-monorepo-template](https://github.com/ijsKoud/kotlin-monorepo-template)
-5. 💪 Opened PR [#12](https://github.com/ijsKoud/kotlin-monorepo-template/pull/12) in [ijsKoud/kotlin-monorepo-template](https://github.com/ijsKoud/kotlin-monorepo-template)
-6. 🎉 Merged PR [#11](https://github.com/ijsKoud/kotlin-monorepo-template/pull/11) in [ijsKoud/kotlin-monorepo-template](https://github.com/ijsKoud/kotlin-monorepo-template)
-7. 💪 Opened PR [#11](https://github.com/ijsKoud/kotlin-monorepo-template/pull/11) in [ijsKoud/kotlin-monorepo-template](https://github.com/ijsKoud/kotlin-monorepo-template)
-8. 🎉 Merged PR [#2](https://github.com/ijsKoud/appiecal/pull/2) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
-9. 🎉 Merged PR [#116](https://github.com/ijsKoud/homelab-gitops/pull/116) in [ijsKoud/homelab-gitops](https://github.com/ijsKoud/homelab-gitops)
-10. 💪 Opened PR [#116](https://github.com/ijsKoud/homelab-gitops/pull/116) in [ijsKoud/homelab-gitops](https://github.com/ijsKoud/homelab-gitops)
+1. 💪 Opened PR [#11](https://github.com/ijsKoud/appiecal/pull/11) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
+2. 💪 Opened PR [#10](https://github.com/ijsKoud/appiecal/pull/10) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
+3. 🎉 Merged PR [#8](https://github.com/ijsKoud/appiecal/pull/8) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
+4. 🎉 Merged PR [#7](https://github.com/ijsKoud/appiecal/pull/7) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
+5. 🎉 Merged PR [#6](https://github.com/ijsKoud/appiecal/pull/6) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
+6. 💪 Opened PR [#8](https://github.com/ijsKoud/appiecal/pull/8) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
+7. 💪 Opened PR [#7](https://github.com/ijsKoud/appiecal/pull/7) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
+8. 💪 Opened PR [#6](https://github.com/ijsKoud/appiecal/pull/6) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
+9. 🎉 Merged PR [#4](https://github.com/ijsKoud/appiecal/pull/4) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
+10. 💪 Opened PR [#4](https://github.com/ijsKoud/appiecal/pull/4) in [ijsKoud/appiecal](https://github.com/ijsKoud/appiecal)
 <!--END_SECTION:activity-->
 
 ---
